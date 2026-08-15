@@ -1,3 +1,5 @@
+
+
 ### LYPopoverView
 ![image0](image_00.png)
 ![image1](image_01.png)
@@ -6,8 +8,8 @@
 ---
 
 ~~~swift
-let popverView = LYPopoverView.init(frame: CGRect.init(x: 0, y: 0, width:LYPopoverViewWidth , height: 0), titles:["test", "test1", "标签"])
+let popoverView = LYPopoverView.init(frame: CGRect.init(x: 0, y: 0, width:LYPopoverViewWidth , height: 0), titles:["test", "test1", "标签"])
 view.addSubview(popoverView)
-popverView.showFromRect(rect: CGRect(origin: CGPoint(x: 100, y: 50), size: .zero))
+popoverView.showFromRect(rect: CGRect(origin: CGPoint(x: 100, y: 50), size: .zero))
 
 ~~~
